@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+pandas
+chromadb
+sentence-transformers
+groq
+pytest
+httpx
+pydantic
+python-dotenv
+requests
