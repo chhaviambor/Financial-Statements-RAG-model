@@ -1,3 +1,7 @@
+import os
+# Force pure-python implementation of protobuf to avoid descriptor errors on Python 3.14
+os.environ["PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION"] = "python"
+
 import streamlit as st
 import time
 import pandas as pd

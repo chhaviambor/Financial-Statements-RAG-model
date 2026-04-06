@@ -2,11 +2,12 @@ fastapi
 uvicorn
 streamlit
 pandas
-chromadb
+chromadb>=0.4.24
+protobuf==4.25.3
 sentence-transformers
 groq
 pytest
 httpx
-pydantic
+pydantic>=2.0.0
 python-dotenv
 requests
