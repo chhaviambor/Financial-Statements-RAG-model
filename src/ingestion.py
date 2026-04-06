@@ -47,7 +47,9 @@ class DataIngestor:
         # Let's fill NaNs so we don't lose the whole row for 1 missing metric.
         # The prompt says "Handle missing values: Explicitly mention missing values" in generation, 
         # so representing them as 'Missing' in text makes sense.
-        df.fillna('Missing', inplace=True)
+        # Convert all columns to object type before filling to allow the string "Missing" 
+        # alongside numeric values (e.g., float64) without raising TypeErrors.
+        df = df.astype(object).fillna('Missing')
         
         return df
 
